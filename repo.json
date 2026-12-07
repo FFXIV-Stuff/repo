@@ -7,8 +7,17 @@
     "Description": "Swap walk/run animations between races. Swap weapon hold, movement, and auto-attack animations between jobs. Auto-apply Glamourer designs by territory. Requires Penumbra and Glamourer.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/FFXIV-Stuff/AnimSwapper",
-    "Tags": ["animation", "swap", "glamourer", "penumbra", "race", "job"],
-    "CategoryTags": ["utility"],
+    "Tags": [
+      "animation",
+      "swap",
+      "glamourer",
+      "penumbra",
+      "race",
+      "job"
+    ],
+    "CategoryTags": [
+      "utility"
+    ],
     "DalamudApiLevel": 15,
     "Punchline": "Race/job animation swaps + Glamourer territory automation",
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-Stuff/AnimSwapper/main/images/icon.png",
@@ -44,7 +53,9 @@
     "DalamudApiLevel": 15,
     "Punchline": "Like you'd ever be sick of the in-game music, right?",
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-Stuff/FantasyPlayer/main/.repo_resources/logo.png",
-    "ImageUrls": ["https://raw.githubusercontent.com/FFXIV-Stuff/FantasyPlayer/main/.repo_resources/player_preview.png"],
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/FFXIV-Stuff/FantasyPlayer/main/.repo_resources/player_preview.png"
+    ],
     "DownloadLinkInstall": "https://github.com/FFXIV-Stuff/FantasyPlayer/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/FFXIV-Stuff/FantasyPlayer/releases/latest/download/latest.zip",
     "IsHide": false,
@@ -54,18 +65,26 @@
     "Author": "Robert5204, Mafuyu",
     "Name": "FFLogs Uploader",
     "InternalName": "FFLogsPlugin",
-    "AssemblyVersion": "1.3.0.2",
+    "AssemblyVersion": "1.3.0.4",
     "Description": "Upload ACT combat logs to FFLogs without leaving the game. Supports live logging and manual log uploads.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/FFXIV-Stuff/FFLogsUploader",
-    "Tags": ["fflogs", "parsing", "upload", "logging"],
-    "CategoryTags": ["utility"],
+    "Tags": [
+      "fflogs",
+      "parsing",
+      "upload",
+      "logging"
+    ],
+    "CategoryTags": [
+      "utility"
+    ],
     "DalamudApiLevel": 15,
     "Punchline": "Upload combat logs to FFLogs directly from the game",
-    "DownloadLinkInstall": "https://github.com/FFXIV-Stuff/FFLogsUploader/releases/latest/download/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-Stuff/FFLogsUploader/releases/latest/download/latest.zip",
+    "DownloadLinkInstall": "https://github.com/FFXIV-Stuff/FFLogsUploader/releases/download/latest/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-Stuff/FFLogsUploader/releases/download/latest/latest.zip",
     "IsHide": false,
-    "IsTestingExclusive": false
+    "IsTestingExclusive": false,
+    "IconUrl": "https://raw.githubusercontent.com/FFXIV-Stuff/FFLogsUploader/refs/heads/main/images/icon.png"
   },
   {
     "Author": "ItsBexy",
@@ -90,7 +109,10 @@
     "Description": "Browse gear available for each class or job and find possible upgrades.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/FFXIV-Stuff/Gearsetter",
-    "Tags": ["gearset", "gearsets"],
+    "Tags": [
+      "gearset",
+      "gearsets"
+    ],
     "DalamudApiLevel": 15,
     "Punchline": "Find gear upgrades",
     "IconUrl": "https://plugins.carvel.li/icons/Gearsetter.png",
@@ -107,7 +129,17 @@
     "Description": "Tweak the game's colours, use GPose filters anywhere, and add optional depth of field or vignette.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/FFXIV-Stuff/LiteShade",
-    "Tags": ["graphics", "colour", "color", "filters", "shaders", "presets", "gpose", "dof", "vignette"],
+    "Tags": [
+      "graphics",
+      "colour",
+      "color",
+      "filters",
+      "shaders",
+      "presets",
+      "gpose",
+      "dof",
+      "vignette"
+    ],
     "DalamudApiLevel": 15,
     "Punchline": "A little less green.",
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-Stuff/LiteShade/master/Images/icon.png",
@@ -124,7 +156,11 @@
     "Description": "Browse xivmodarchive.com inside the game and install mods into Penumbra in one click.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/FFXIV-Stuff/ModArchiveBrowser",
-    "Tags": ["browser", "plugin", "mods"],
+    "Tags": [
+      "browser",
+      "plugin",
+      "mods"
+    ],
     "DalamudApiLevel": 15,
     "Punchline": "Browse and install mods from the comfort of your FFXIV house",
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-Stuff/ModArchiveBrowser/master/images/icon.png",
@@ -141,7 +177,13 @@
     "Description": "Save and load house furniture layouts and import or export layouts from ReMakePlace.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/FFXIV-Stuff/plugin",
-    "Tags": ["makeplace", "housing", "furniture", "remakeplace", "re-makeplace"],
+    "Tags": [
+      "makeplace",
+      "housing",
+      "furniture",
+      "remakeplace",
+      "re-makeplace"
+    ],
     "DalamudApiLevel": 15,
     "Punchline": "Automatically save and load furniture layouts in your house.",
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-Stuff/plugin/master/icon.png",
@@ -158,7 +200,13 @@
     "Description": "Store unlimited macros and create Lua scripts.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/FFXIV-Stuff/SomethingNeedDoing",
-    "Tags": ["crafting", "automation", "lua", "macros", "scripting"],
+    "Tags": [
+      "crafting",
+      "automation",
+      "lua",
+      "macros",
+      "scripting"
+    ],
     "DalamudApiLevel": 15,
     "Punchline": "Work work.",
     "IconUrl": "https://s3.puni.sh/media/plugin/34/icon-z405dwrdjem.png",
